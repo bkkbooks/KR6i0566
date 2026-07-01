@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0566/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 圓覺經序注
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X10/X10n0255.xml
+    old_id: X10n0255
+hash: sha256:2b5c5dbbca5853ef8c265bbb0552e70cf490d701c2b44e782eec7559037b12ed

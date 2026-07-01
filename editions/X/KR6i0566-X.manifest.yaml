@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6i0566/X/v1
+canonical_location: https://kanripo.org/bkk/KR6i0566/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 圓覺經序注
+  identifiers:
+    krp: KR6i0566
+    cbeta: X10n0255
+    cbeta_old_id: X10n0255
+    authorityid: CA0005249
+    json_key: X0255
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X10/X10n0255.xml
+    old_id: X10n0255
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0566_000-X.yaml, hash: 'sha256:2b5c5dbbca5853ef8c265bbb0552e70cf490d701c2b44e782eec7559037b12ed'}
+  - {seq: 1, filename: KR6i0566_001-X.yaml, hash: 'sha256:7d205a13c541676070140f763c926b07bbeef83729cbc35f18c713a53f2ccb21'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0566_000-X.markers.yaml, hash: 'sha256:072504af58f2aea2d06ba9d8f369e7f90915323887c1e6e6da2406d621d2087e'}
+  - {seq: 1, role: markers, filename: assets/KR6i0566_001-X.markers.yaml, hash: 'sha256:7f6c1480c2817b849062bf5d7b531f85f3816d7a53febd47347d4341eaf06964'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0566_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 2520
+  label: 大方廣圓覺修多羅了義經註序
+  type: juan
+  level: 1
+hash: sha256:717d14095c5094ce286e4c4592da2e5681a560da639e8865a02c0159423c5135

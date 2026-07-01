@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6i0566/v1
+canonical_location: https://kanripo.org/bkk/KR6i0566/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 圓覺經序注
+  identifiers:
+    alt_id:
+    - X10n0255
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X10/X10n0255.xml
+    old_id: X10n0255
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0566_000.yaml, hash: 'sha256:2b5c5dbbca5853ef8c265bbb0552e70cf490d701c2b44e782eec7559037b12ed'}
+  - {seq: 1, filename: KR6i0566_001.yaml, hash: 'sha256:09cb2310a564d4a04b26e28c12c83861ce2437f2f0a54a31312f486b57981ca4'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0566_001.markers.yaml, hash: 'sha256:9900ca6ee9cb180fd9081dee1c7654076e5abd3c26b8b6de45e1a8480dd72d2d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0566_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 2520
+  label: 大方廣圓覺修多羅了義經註序
+  type: juan
+  level: 1
+hash: sha256:485696d6500998379798ef02f63421d9b8971b309a9b9aa346ae53d3327c7789
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
