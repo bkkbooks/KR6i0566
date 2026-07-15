@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0566/v1
 canonical_location: https://kanripo.org/bkk/KR6i0566/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 圓覺經序注
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0566_000.yaml, hash: 'sha256:2b5c5dbbca5853ef8c265bbb0552e70cf490d701c2b44e782eec7559037b12ed'}
-  - {seq: 1, filename: KR6i0566_001.yaml, hash: 'sha256:7d205a13c541676070140f763c926b07bbeef83729cbc35f18c713a53f2ccb21'}
+  - {seq: 1, filename: KR6i0566_001.yaml, hash: 'sha256:939a951cae29e21d763d50dc9f636cbe3ed89fc9605eed12283640d69bc4a8cb'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0566_000.markers.yaml, hash: 'sha256:1efd2d752d2756697382a09d6dbed508f221f44366cceaa2e1b241cbf4b43ed6'}
-  - {seq: 1, role: markers, filename: assets/KR6i0566_001.markers.yaml, hash: 'sha256:297b541c1d26d02ddd78777c716fab8b49843d2f6794408e3f5d84b39b7b3312'}
+  - {seq: 1, role: markers, filename: assets/KR6i0566_001.markers.yaml, hash: 'sha256:90e89379d6379864de9bcc73eeb99545cc64dcef182881e30bfb2cc7f1eb968e'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 大方廣圓覺修多羅了義經註序
   type: juan
   level: 1
-hash: sha256:84693daf5013ef7c2080a45ecfac4ca79342186f444635ffc0844562df402afe
+hash: sha256:01ab1fbb74261ff6957c882c1f42c1d5e481ef2de52a6a8924e83d49d5042a0a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
